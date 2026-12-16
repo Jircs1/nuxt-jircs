@@ -99,7 +99,7 @@
     "pathe": "1.1.2",
     "playwright-core": "1.48.2",
     "rimraf": "6.0.1",
-    "semver": "7.6.3",
+    "semver": "7.8.6",
     "sherif": "1.0.1",
     "std-env": "3.7.0",
     "tinyexec": "0.3.1",
